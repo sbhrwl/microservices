@@ -14,13 +14,9 @@ The objective of this deployment is to make the GFC application available within
 
 The proposed approach is a single-tenant deployment, hosted within the EAC infrastructure.
 
-The application will use the existing Head-End System, or HES, infrastructure for communicating switching commands to the meters.
+The application will use the existing Head-End System, infrastructure for communicating switching commands to the meters.
 
-***Does this mean we are introducing a completely new system for meter communication?***
-
-No. The intention is to integrate with the customer's existing HES infrastructure.
-
-The GFC application will manage the operator-facing functionality and coordinate the control operations, while the existing HES ActiveMQ messaging infrastructure will be used to communicate with the connected systems.
+The GFC application will manage the **operator-facing functionality** and **coordinate the control operations**, while the existing HES ActiveMQ messaging infrastructure will be used to communicate with the connected systems.
 
 This approach allows us to introduce the GFC application while making use of the existing communication infrastructure.
 
