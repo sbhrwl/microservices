@@ -15,9 +15,7 @@ I'll navigate to the Import button and select the master data file.
 
 Before importing, the application provides a summary of the number of flexibility records found.
 
-***Wouldn't it be useful to know how these flexibilities will be organised before we import them?***
-
-As the master data already contains group mappings. The application automatically identifies the distinct groups and assigns the corresponding flexibilities to them.
+*As the master data already contains group mappings*. The application automatically identifies the distinct groups and assigns the corresponding flexibilities to them.
 
 Let's confirm the import.
 
