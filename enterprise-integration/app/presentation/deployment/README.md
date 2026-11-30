@@ -26,8 +26,6 @@ This approach allows us to introduce the GFC application while making use of the
 
 ## Understanding the deployment architecture
 
-***Can you walk us through the proposed architecture and explain how the different components interact?***
-
 Let's look at the deployment architecture.
 
 The solution is divided across two virtual machines hosted within the EAC data centre.
@@ -43,16 +41,6 @@ Once an operator signs in, the application provides access to the functionality 
 The GFC application communicates with the database to retrieve and store application information.
 
 When an operator initiates a switching command, the application forwards the command to the customer's existing HES ActiveMQ infrastructure.
-
-***Why are we separating the application and database across two virtual machines?***
-
-The proposed architecture separates the application layer from the data layer.
-
-This gives each component its own allocated infrastructure and keeps the database independently hosted from the application services.
-
-It also establishes a clear separation of responsibilities for installation, operation, and maintenance.
-
-So, at a high level, operators interact with the GFC application, the application uses PostgreSQL for data storage, and switching commands are communicated through the existing HES ActiveMQ.
 
 ## Reviewing infrastructure and connectivity
 
