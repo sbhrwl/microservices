@@ -7,19 +7,17 @@
 
 ***How do we get our existing flexibility assets into the system so that they can be managed and controlled?***
 
-Let's start with a fresh environment. As you can see, we are currently logged in as an operator, and there is no flexibility data available.
+As you can see, we are currently logged in as an operator, and there is no flexibility data available.
 
 The first step is to import the master data.
 
-I'll navigate to the Import functionality and select the relevant files.
+I'll navigate to the Import button and select the master data file.
 
-Before importing, the application provides a summary of the information it has identified, including the number of flexibility records found.
+Before importing, the application provides a summary of the number of flexibility records found.
 
 ***Wouldn't it be useful to know how these flexibilities will be organised before we import them?***
 
-The good thing here is that we don't need to manually organise the assets.
-
-The master data already contains group mappings. The application automatically identifies the distinct groups and assigns the corresponding flexibilities to them.
+As the master data already contains group mappings. The application automatically identifies the distinct groups and assigns the corresponding flexibilities to them.
 
 Let's confirm the import.
 
