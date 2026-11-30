@@ -31,14 +31,6 @@ Let's select one of these groups.
 
 Here, we can see the individual flexibilities associated with this group, along with their corresponding power information.
 
-***If we have hundreds or thousands of flexibilities, would it be practical to go through every record individually?***
-
-That's why we provide filtering capabilities.
-
-I can apply filters to narrow down the displayed flexibilities based on the available group or category information.
-
-This allows the operator to quickly identify the relevant assets.
-
 ***But what if I want to investigate one particular flexibility in more detail? Can I see the actual device behind it?***
 
 Let's select one.
